@@ -3,53 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>Shema Elisa | Gospel Music & Ministry | Feedback & Contact</title>
-
-      <link rel="icon" href="assets/image/kelly.jpg" type="image/x-icon"> 
-        
+    <title>Shema Elisa | Official Gospel Ministry | Worship & Events</title>
+    <link rel="icon" href="assets/image/kelly.jpg" type="image/jpeg">
+    
+    <!-- Font Awesome & Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
     
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Poppins:wght@400;500;600;700&display=swap');
-        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
         :root {
             --purple: #6b21a8;
-            --dark: #1a0033;
+            --purple-dark: #4c1d95;
             --gold: #d4af37;
-            --light: #f8f4ff;
-            --soft-gray: #f0edf7;
+            --gold-light: #f3d572;
+            --dark: #0f0b1a;
+            --light-bg: #fefbf7;
+            --gray-light: #f5f3fe;
+            --shadow: 0 25px 45px -12px rgba(0,0,0,0.2);
         }
-        
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-      body {
-    font-family: 'Poppins', sans-serif;
-    line-height: 1.7;
-    color: #333;
-    scroll-behavior: smooth;
 
-    background:
-        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
-        url("assets/image/elisa.jpeg") no-repeat center/cover fixed;
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--light-bg);
+            color: #1e1b2f;
+            scroll-behavior: smooth;
+        }
 
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-
-}
-            
-        
-
-        /* HEADER */
+        /* Navigation */
         nav {
-            background: rgba(26, 0, 51, 0.97);
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            padding: 18px 0;
+            background: rgba(15, 11, 26, 0.96);
             backdrop-filter: blur(12px);
-            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 16px 0;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
         }
+
         .nav-container {
             max-width: 1400px;
             margin: 0 auto;
@@ -59,1717 +56,779 @@
             align-items: center;
             flex-wrap: wrap;
         }
+
         .logo {
-            font-size: 30px;
-            font-weight: 700;
-            color: white;
-            text-decoration: none;
-            letter-spacing: 1px;
+            font-size: 1.8rem;
+            font-weight: 800;
             font-family: 'Cinzel', serif;
+            color: white;
+            letter-spacing: 1px;
         }
+
+        .logo span {
+            color: var(--gold);
+        }
+
         .nav-links {
             display: flex;
-            gap: 35px;
+            gap: 32px;
         }
+
         .nav-links a {
-            color: #eee;
+            color: #f0eef7;
             text-decoration: none;
-            font-weight: 500;
+            font-weight: 600;
             transition: 0.3s;
+            font-size: 1rem;
         }
+
         .nav-links a:hover, .nav-links a.active {
             color: var(--gold);
         }
 
-        /* HERO */
+        /* Hero Section */
         .hero {
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(26,0,51,0.85)), 
-                        url('assets/image/elisa.jpeg') no-repeat center/cover;
-            color: white;
-            text-align: center;
             min-height: 95vh;
+            background: linear-gradient(125deg, rgba(15,11,26,0.85), rgba(107,33,168,0.7)), url('assets/image/elisa.jpeg') center/cover fixed;
             display: flex;
             align-items: center;
-            justify-content: center;
-            flex-direction: column;
+            text-align: center;
+            color: white;
+            margin-top: 0;
         }
+
+        .hero-content {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
         .hero h1 {
             font-size: 5rem;
             font-family: 'Cinzel', serif;
+            font-weight: 800;
             margin-bottom: 15px;
-            text-shadow: 2px 2px 15px rgba(0,0,0,0.5);
+            text-shadow: 0 10px 20px rgba(0,0,0,0.3);
         }
+
         .hero p {
-            font-size: 1.8rem;
-            margin-bottom: 45px;
-            font-weight: 300;
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            font-weight: 400;
+            opacity: 0.95;
         }
 
-        /* SECTIONS */
-        section { padding: 100px 0; }
-        .container { max-width: 1400px; margin: 0 auto; padding: 0 40px; }
-
-        h2 {
-            font-size: 2.9rem;
-            text-align: center;
-            margin-bottom: 60px;
-            font-family: 'Cinzel', serif;
-            color: var(--purple);
+        .btn-group {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
         }
 
         .btn {
-            background: var(--purple);
-            color: white;
-            padding: 14px 38px;
-            border: none;
-            border-radius: 50px;
+            padding: 14px 36px;
+            border-radius: 60px;
+            font-weight: 700;
             font-size: 1rem;
-            font-weight: 600;
+            border: none;
             cursor: pointer;
             transition: all 0.3s ease;
-            display: inline-block;
-            text-decoration: none;
-        }
-        .btn:hover {
-            background: #4a1670;
-            transform: translateY(-5px);
-            box-shadow: 0 12px 25px rgba(107, 33, 168, 0.4);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
         }
 
-        /* featured song */
-        .featured {
-            background: linear-gradient(135deg, #6b21a8, #9333ea);
+        .btn-primary {
+            background: var(--gold);
+            color: #1a0f2e;
+        }
+
+        .btn-primary:hover {
+            background: #f0c43a;
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px rgba(212,175,55,0.4);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid white;
             color: white;
-            padding: 45px 30px;
-            border-radius: 35px;
-            text-align: center;
-            margin-bottom: 70px;
-            box-shadow: 0 20px 35px rgba(107, 33, 168, 0.3);
         }
-        .featured h3 { font-size: 2.4rem; margin-bottom: 10px;}
 
-        /* music grid */
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.15);
+            transform: translateY(-4px);
+        }
+
+        .btn-purple {
+            background: var(--purple);
+            color: white;
+        }
+
+        .btn-purple:hover {
+            background: #5a1e91;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 28px rgba(107,33,168,0.4);
+        }
+
+        /* Sections */
+        section {
+            padding: 100px 0;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+
+        .section-title {
+            font-size: 2.8rem;
+            text-align: center;
+            font-family: 'Cinzel', serif;
+            color: var(--purple-dark);
+            margin-bottom: 15px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #5b5b7a;
+            max-width: 650px;
+            margin: 0 auto 50px;
+            font-size: 1.1rem;
+        }
+
+        /* Featured Single */
+        .featured-single {
+            background: linear-gradient(135deg, #4c1d95, #7c3aed);
+            border-radius: 32px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            overflow: hidden;
+            margin-bottom: 70px;
+            box-shadow: var(--shadow);
+        }
+
+        .featured-image {
+            position: relative;
+            min-height: 380px;
+        }
+
+        .featured-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .play-btn-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.35);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .play-circle {
+            width: 80px;
+            height: 80px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: var(--purple);
+            transition: 0.3s;
+        }
+
+        .featured-content {
+            padding: 50px;
+            color: white;
+        }
+
+        .featured-label {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.8rem;
+            margin-bottom: 12px;
+        }
+
+        .featured-title {
+            font-size: 2.6rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        /* Music Grid */
         .music-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 28px;
         }
-        .song-card {
-            background: white;
-            border-radius: 25px;
-            overflow: hidden;
-            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
-            transition: 0.25s ease;
-        }
-        .song-card:hover { transform: translateY(-12px); box-shadow: 0 20px 35px rgba(107,33,168,0.2);}
 
-        /* events */
+        .music-card {
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            transition: all 0.35s;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .music-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 35px rgba(0,0,0,0.12);
+        }
+
+        .music-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .music-info {
+            padding: 24px;
+        }
+
+        /* Events enhanced */
         .events-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 35px;
+            gap: 30px;
         }
+
         .event-card {
             background: white;
             border-radius: 28px;
-            padding: 35px 20px;
-            box-shadow: 0 12px 28px rgba(0,0,0,0.08);
-            text-align: center;
-            transition: 0.3s;
-        }
-        .event-card:hover { transform: translateY(-8px);}
-
-        /* ministry dark */
-        .ministry-section {
-            background: var(--dark);
-            color: white;
-        }
-        .ministry-section h2 { color: var(--gold);}
-
-        /* ========== NEW SPLIT FEEDBACK + MESSAGE FORM ========== */
-        .split-form-section {
-            background: var(--light);
-            padding: 90px 0;
-        }
-        .forms-wrapper {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 40px;
-            justify-content: space-between;
-        }
-        .form-card {
-            flex: 1;
-            min-width: 280px;
-            background: white;
-            border-radius: 32px;
-            padding: 40px 35px;
-            box-shadow: 0 25px 45px rgba(107, 33, 168, 0.12);
+            padding: 30px;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.05);
             transition: 0.25s;
+            text-align: center;
         }
-        .form-card h3 {
-            font-size: 1.9rem;
-            margin-bottom: 10px;
+
+        .event-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .event-price {
+            font-size: 1.8rem;
+            font-weight: 800;
             color: var(--purple);
-            font-family: 'Cinzel', serif;
-            display: flex;
-            align-items: center;
-            gap: 12px;
+            margin: 15px 0;
         }
-        .form-card p {
-            color: #555;
-            margin-bottom: 30px;
-            border-left: 3px solid var(--gold);
-            padding-left: 15px;
+
+        .vip-badge {
+            background: linear-gradient(135deg, #d4af37, #f3c26b);
+            color: #1e1b2f;
+            font-weight: bold;
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            display: inline-block;
+            margin-bottom: 12px;
         }
-        .split-input, .split-textarea {
+
+        /* Ministry Vision */
+        .ministry-section {
+            background: linear-gradient(110deg, #0f0b1a 0%, #251b3b 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .ministry-quote {
+            max-width: 800px;
+            margin: auto;
+            font-size: 1.3rem;
+            line-height: 1.6;
+        }
+
+        /* Form & Testimonials */
+        .forms-wrapper {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .form-card {
+            background: white;
+            border-radius: 28px;
+            padding: 40px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+        }
+
+        .form-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+            color: var(--purple-dark);
+        }
+
+        .split-input, .split-textarea, select.split-input {
             width: 100%;
             padding: 14px 18px;
             margin-bottom: 20px;
-            border: 1.5px solid #e0d6f0;
-            border-radius: 18px;
-            font-family: 'Poppins', sans-serif;
-            font-size: 0.95rem;
+            border: 1.5px solid #e2ddf0;
+            border-radius: 20px;
+            font-family: 'Inter', sans-serif;
             transition: 0.2s;
         }
-        .split-input:focus, .split-textarea:focus {
+
+        .split-input:focus {
+            border-color: var(--gold);
             outline: none;
-            border-color: var(--purple);
-            box-shadow: 0 0 0 3px rgba(107,33,168,0.2);
         }
-        .success-feedback, .success-message {
-            display: none;
-            background: #d4edda;
-            color: #155724;
-            padding: 14px;
-            border-radius: 28px;
-            margin-top: 20px;
-            font-size: 0.9rem;
-            text-align: center;
-        }
+
         .error-text {
-            color: #c7254e;
+            color: #e53e3e;
             font-size: 0.8rem;
-            margin-top: -12px;
-            margin-bottom: 15px;
             display: none;
+            margin-bottom: 12px;
         }
-        .btn-block {
-            width: 100%;
-            padding: 15px;
-            font-size: 1rem;
+
+        .success-msg {
+            background: #e9f9ef;
+            color: #2d6a4f;
+            padding: 12px;
+            border-radius: 28px;
+            text-align: center;
+            display: none;
+            margin-top: 15px;
         }
-        hr.divider-light {
-            margin: 20px 0;
-            border: 0;
-            height: 1px;
-            background: linear-gradient(to right, transparent, #b39ddb, transparent);
-        }
-        /* testimonials */
+
+        /* Testimonials */
         .testimonial-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-            gap: 35px;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
         }
+
         .testimonial-card {
             background: white;
-            padding: 35px;
             border-radius: 28px;
-            box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+            padding: 30px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            transition: 0.3s;
         }
-        .stars { color: var(--gold); font-size: 1.4rem; margin-bottom: 15px; letter-spacing: 2px;}
-        .quote { font-style: italic; margin-bottom: 20px; color: #2d2d2d;}
 
-        /* footer */
-        footer {
-            background: var(--dark);
-            color: #ccc;
-            padding: 70px 0 30px;
+        .stars {
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-bottom: 15px;
         }
+
+        /* Footer */
+        .footer {
+            background: #0a0718;
+            color: #ccc;
+            padding: 60px 0 30px;
+        }
+
         .footer-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 45px;
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 0 40px;
+            gap: 40px;
+            margin-bottom: 40px;
         }
-        .footer-col h3 { color: var(--gold); margin-bottom: 20px;}
 
-        @media (max-width: 900px) {
-            .nav-container { flex-direction: column; gap: 12px; }
-            .hero h1 { font-size: 3rem; }
-            h2 { font-size: 2.2rem; }
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            margin: 30px 0 20px;
         }
-    </style>
-</head>
-<body>
 
-    <nav>
-        <div class="nav-container">
-            <a href="#" class="logo">✨ SHEMA ELISA</a>
-            <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#music">Music</a>
-                <a href="#events">Events</a>
-                <a href="#ministry">Ministry</a>
-                <a href="#contact-forms">Contact</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- HERO -->
-    <section id="home" class="hero">
-        <div class="container">
-            <h1>SHEMA ELISA</h1>
-            <p>Gospel Singer • Songwriter • Minister</p>
-            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
-                <a href="#music" class="btn">🎧 Listen to Music</a>
-                <a href="#events" class="btn" style="background: transparent; border: 2px solid white;">🎟️ Get Tickets</a>
-            </div>
-        </div>
-    </section>
-<!-- MUSIC SECTION -->
-<section id="music" class="music-section">
-    <div class="container">
-        
-        <!-- Header -->
-        <div class="section-header">
-            <span class="badge">🎵 WORSHIP MUSIC</span>
-            <h2 class="section-title">Latest Worship</h2>
-            <p class="section-subtitle">Encounter God's presence through anointed music</p>
-        </div>
-
-        <!-- Featured Single -->
-        <div class="featured-single">
-            <div class="featured-image">
-                <img src="assets/image/emmy.png" alt="Shima Imana">
-                <div class="play-overlay" onclick="window.open('https://youtu.be/zjD8IDvkFeI', '_blank')">
-                    <div class="play-button">▶</div>
-                </div>
-            </div>
-            
-            <div class="featured-content">
-                <div class="featured-label">NEW SINGLE • OUT NOW</div>
-                <h3 class="featured-title">"SHIMA IMANA"</h3>
-                <p class="featured-desc">A powerful declaration of God's presence. Official Music Video.</p>
-                
-                <div class="featured-buttons">
-                    <button onclick="window.open('https://youtu.be/zjD8IDvkFeI', '_blank')" class="btn btn-primary">
-                        ▶ Watch Official Video
-                    </button>
-                    <button onclick="alert('Streaming links coming soon')" class="btn btn-secondary">
-                        Listen on Spotify, Apple Music...
-                    </button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Music Grid -->
-        <div class="grid-header">
-            <h3>All Releases</h3>
-            <a href="#" class="view-all">View All <span>→</span></a>
-        </div>
-
-        <div class="music-grid" id="musicGrid"></div>
-    </div>
-</section>
-
-<style>
-    :root {
-        --purple: #6b21a8;
-        --purple-light: #a855f7;
-        --dark: #0f172a;
-        --light: #f8f5f2;
-    }
-
-    .music-section {
-        padding: 100px 0;
-        background: var(--light);
-    }
-
-    .container {
-        max-width: 1280px;
-        margin: 0 auto;
-        padding: 0 20px;
-    }
-
-    /* Section Header */
-    .section-header {
-        text-align: center;
-        margin-bottom: 60px;
-    }
-
-    .badge {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        background: white;
-        padding: 10px 24px;
-        border-radius: 50px;
-        font-weight: 600;
-        font-size: 0.95rem;
-        letter-spacing: 2px;
-        color: var(--purple);
-        box-shadow: 0 4px 15px rgba(107, 33, 168, 0.1);
-    }
-
-    .section-title {
-        font-size: 3.2rem;
-        font-weight: 800;
-        color: #1e2937;
-        margin: 20px 0 12px;
-        line-height: 1.1;
-    }
-
-    .section-subtitle {
-        font-size: 1.25rem;
-        color: #64748b;
-        max-width: 480px;
-        margin: 0 auto;
-    }
-
-    /* Featured Single */
-    .featured-single {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        background: linear-gradient(135deg, #4c1d95, #7e22ce);
-        border-radius: 28px;
-        overflow: hidden;
-        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
-        margin-bottom: 80px;
-    }
-
-    .featured-image {
-        position: relative;
-        height: 100%;
-        min-height: 480px;
-    }
-
-    .featured-image img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-    }
-
-    .play-overlay {
-        position: absolute;
-        inset: 0;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        background: rgba(0, 0, 0, 0.35);
-        cursor: pointer;
-        transition: all 0.4s ease;
-    }
-
-    .play-overlay:hover {
-        background: rgba(0, 0, 0, 0.5);
-    }
-
-    .play-button {
-        width: 90px;
-        height: 90px;
-        background: white;
-        color: var(--purple);
-        font-size: 2.8rem;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 50%;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-        transition: all 0.3s ease;
-    }
-
-    .play-overlay:hover .play-button {
-        transform: scale(1.12);
-    }
-
-    .featured-content {
-        padding: 60px 50px;
-        color: white;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-    }
-
-    .featured-label {
-        font-size: 0.95rem;
-        letter-spacing: 3px;
-        text-transform: uppercase;
-        opacity: 0.9;
-        margin-bottom: 12px;
-    }
-
-    .featured-title {
-        font-size: 2.8rem;
-        font-weight: 700;
-        line-height: 1.1;
-        margin-bottom: 16px;
-    }
-
-    .featured-desc {
-        font-size: 1.2rem;
-        opacity: 0.95;
-        margin-bottom: 40px;
-        line-height: 1.5;
-    }
-
-    /* Buttons */
-    .btn {
-        padding: 16px 32px;
-        border-radius: 16px;
-        font-weight: 600;
-        font-size: 1.05rem;
-        cursor: pointer;
-        transition: all 0.3s ease;
-        border: none;
-    }
-
-    .btn-primary {
-        background: white;
-        color: var(--purple);
-        display: flex;
-        align-items: center;
-        gap: 10px;
-    }
-
-    .btn-primary:hover {
-        transform: translateY(-3px);
-        box-shadow: 0 15px 25px rgba(107, 33, 168, 0.3);
-    }
-
-    .btn-secondary {
-        background: transparent;
-        color: white;
-        border: 2px solid rgba(255,255,255,0.6);
-    }
-
-    .btn-secondary:hover {
-        background: rgba(255,255,255,0.1);
-        border-color: white;
-    }
-
-    /* Grid Header */
-    .grid-header {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        margin-bottom: 30px;
-    }
-
-    .grid-header h3 {
-        font-size: 1.85rem;
-        font-weight: 700;
-        color: #1e2937;
-    }
-
-    .view-all {
-        color: var(--purple);
-        font-weight: 600;
-        text-decoration: none;
-        display: flex;
-        align-items: center;
-        gap: 6px;
-    }
-
-    /* Music Grid */
-    .music-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 28px;
-    }
-
-    .music-card {
-        background: white;
-        border-radius: 24px;
-        overflow: hidden;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-    }
-
-    .music-card:hover {
-        transform: translateY(-12px);
-        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
-    }
-
-    .music-card img {
-        width: 100%;
-        height: 260px;
-        object-fit: cover;
-        transition: transform 0.5s ease;
-    }
-
-    .music-card:hover img {
-        transform: scale(1.06);
-    }
-
-    .music-card .content {
-        padding: 24px;
-    }
-
-    .music-card h4 {
-        font-size: 1.35rem;
-        font-weight: 700;
-        margin-bottom: 6px;
-        color: #1e2937;
-    }
-
-    .music-card p {
-        color: #64748b;
-        margin-bottom: 20px;
-    }
-
-    @media (max-width: 768px) {
-        .featured-single {
-            grid-template-columns: 1fr;
-        }
-        .section-title {
-            font-size: 2.6rem;
-        }
-        .featured-content {
-            padding: 40px 30px;
-        }
-    }
-</style>
-
-    <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Events - Gospel Events</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px;
-        }
-        #events {
-            padding: 80px 0;
-            background: #f8f9fa;
-        }
-        h2 {
-            text-align: center;
-            margin-bottom: 50px;
-            font-size: 2.5rem;
-        }
-        .events-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 25px;
-        }
-        .event-card {
-            background: white;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-            transition: transform 0.3s;
-        }
-        .event-card:hover {
-            transform: translateY(-8px);
-        }
-        .event-card div {
-            padding: 25px;
-        }
-        .event-card h3 {
-            margin-bottom: 10px;
-            color: #333;
-        }
-        .btn {
-            width: 100%;
-            padding: 14px;
-            border: none;
-            border-radius: 8px;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-            margin-top: 10px;
+        .social-icon {
+            background: rgba(255,255,255,0.08);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: 0.2s;
+            color: var(--gold);
+            font-size: 1.3rem;
         }
 
         /* Modal Styles */
         .modal {
             display: none;
             position: fixed;
-            z-index: 1000;
+            z-index: 2000;
             left: 0;
             top: 0;
             width: 100%;
             height: 100%;
-            background: rgba(0, 0, 0, 0.7);
+            background: rgba(0,0,0,0.8);
+            backdrop-filter: blur(12px);
             align-items: center;
             justify-content: center;
         }
+
         .modal-content {
             background: white;
-            padding: 30px;
-            border-radius: 12px;
-            width: 90%;
-            max-width: 420px;
-            position: relative;
-        }
-        .close {
-            position: absolute;
-            top: 10px;
-            right: 20px;
-            font-size: 30px;
-            cursor: pointer;
-            color: #aaa;
-        }
-        .close:hover {
-            color: red;
-        }
-        input, select {
-            width: 100%;
-            padding: 12px;
-            margin: 10px 0;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            font-size: 16px;
-        }
-        label {
-            display: block;
-            margin: 10px 0 5px;
-            font-weight: bold;
-        }
-    </style>
-</head><!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>Elevate Events | Gospel Tour 2026</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        :root {
-            --purple: #6b21a8;
-            --deep-purple: #4c1d95;
-            --light: #f9f7fe;
-        }
-        body {
-            font-family: 'Inter', system-ui, sans-serif;
-            background: white;
-        }
-        html { scroll-behavior: smooth; }
-
-        /* Navigation */
-        .nav-placeholder {
-            background: white;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
-        }
-        .nav-links {
-            display: flex;
-            justify-content: center;
-            gap: 2.5rem;
-            padding: 1.2rem;
-            flex-wrap: wrap;
-        }
-        .nav-links a { text-decoration: none; font-weight: 600; color: #2d2a3e; }
-        .nav-links a:hover { color: var(--purple); }
-
-        .container { max-width: 1280px; margin: 0 auto; padding: 0 28px; }
-
-        #events {
-            background: var(--light);
-            padding: 100px 0 130px;
-        }
-        #events h2 {
-            font-size: 2.8rem;
-            text-align: center;
-            margin-bottom: 3rem;
-            background: linear-gradient(135deg, #4c1d95, #a855f7);
-            -webkit-background-clip: text;
-            color: transparent;
-        }
-
-        .events-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 2.2rem;
-        }
-        .event-card {
-            background: white;
-            border-radius: 2rem;
-            overflow: hidden;
-            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1);
-            transition: all 0.4s ease;
-        }
-        .event-card:hover {
-            transform: translateY(-12px);
-        }
-
-        .btn {
-            width: 100%;
-            padding: 0.9rem;
-            background: var(--purple);
-            color: white;
-            border: none;
-            border-radius: 60px;
-            font-weight: 600;
-            cursor: pointer;
-        }
-
-        /* Modal */
-        .modal {
-            display: none;
-            position: fixed;
-            z-index: 4000;
-            left: 0; top: 0;
-            width: 100%; height: 100%;
-            background: rgba(15, 10, 30, 0.85);
-            backdrop-filter: blur(10px);
-            align-items: center;
-            justify-content: center;
-        }
-        .modal-content {
-            background: white;
-            padding: 2rem;
-            border-radius: 2rem;
-            width: 90%;
             max-width: 520px;
-            max-height: 92vh;
-            overflow-y: auto;
-            box-shadow: 0 40px 80px rgba(0,0,0,0.35);
+            width: 90%;
+            border-radius: 36px;
+            padding: 30px;
             position: relative;
         }
-        .close-btn {
+
+        .close-modal {
             position: absolute;
-            top: 1rem;
-            right: 1.5rem;
-            font-size: 2rem;
+            right: 20px;
+            top: 20px;
+            font-size: 28px;
             cursor: pointer;
-            color: #aaa;
         }
 
-        .scroll-nav-icons {
-            display: flex;
-            justify-content: flex-end;
-            gap: 10px;
-            margin-bottom: 15px;
-        }
-        .scroll-icon {
-            padding: 8px 14px;
-            background: #f3e8ff;
-            border: none;
-            border-radius: 50px;
-            font-size: 0.9rem;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            gap: 6px;
-        }
-        .scroll-icon:hover {
-            background: var(--purple);
-            color: white;
-        }
-
-        .quantity-wrapper {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 1rem;
-            margin: 1rem 0;
-        }
-        .qty-btn {
-            width: 50px;
-            height: 50px;
-            font-size: 1.8rem;
-            background: #f1f5f9;
-            border: none;
-            border-radius: 50%;
-            cursor: pointer;
-        }
-        .success-msg {
-            display: none;
-            background: #e6f7e6;
-            color: #0a5e2e;
-            padding: 1rem;
-            border-radius: 28px;
-            text-align: center;
-            margin-top: 1rem;
+        @media (max-width: 900px) {
+            .hero h1 { font-size: 3rem; }
+            .featured-single { grid-template-columns: 1fr; }
+            .section-title { font-size: 2.2rem; }
         }
     </style>
 </head>
 <body>
 
-<div class="nav-placeholder">
-    <div class="nav-links">
-        <a href="#events">Events</a>
-        <a href="#events">Tour 2026</a>
+<nav>
+    <div class="nav-container">
+        <a href="#" class="logo">SHEMA <span>ELISA</span></a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#music">Music</a>
+            <a href="#events">Events</a>
+            <a href="#ministry">Ministry</a>
+            <a href="#contact">Connect</a>
+        </div>
     </div>
-</div>
+</nav>
 
-<!-- EVENTS SECTION -->
+<!-- Hero -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1>SHEMA ELISA</h1>
+        <p>Worship Leader • Psalmist • Revivalist</p>
+        <div class="btn-group">
+            <a href="#music" class="btn btn-primary"><i class="fas fa-music"></i> Listen Now</a>
+            <a href="#events" class="btn btn-outline"><i class="fas fa-ticket-alt"></i> Get Tickets</a>
+        </div>
+    </div>
+</section>
+
+<!-- Music Section -->
+<section id="music">
+    <div class="container">
+        <div class="section-title">🎧 Anointed Worship</div>
+        <div class="section-subtitle">Streams of living water through spirit-filled melodies</div>
+
+        <div class="featured-single">
+            <div class="featured-image">
+                <img src="assets/image/emmy.png" alt="worship album">
+                <div class="play-btn-overlay" onclick="window.open('https://youtu.be/zjD8IDvkFeI', '_blank')">
+                    <div class="play-circle">▶</div>
+                </div>
+            </div>
+            <div class="featured-content">
+                <div class="featured-label">⭐ NEW SINGLE ⭐</div>
+                <div class="featured-title">"SHIMA IMANA"</div>
+                <p style="margin-bottom: 25px;">A prophetic declaration of God's majesty. Official video out now.</p>
+                <button onclick="window.open('https://youtu.be/zjD8IDvkFeI', '_blank')" class="btn btn-primary" style="background: white; color: #4c1d95;">Watch Video →</button>
+            </div>
+        </div>
+
+        <div class="music-grid" id="musicGrid"></div>
+    </div>
+</section>
+
+<!-- Events Section with VIP and Enhanced Register -->
 <section id="events">
     <div class="container">
-        <h2>🌍 Upcoming Events & Tour 2026</h2>
-        
+        <div class="section-title">🔥 Upcoming Events & Tour 2026</div>
+        <div class="section-subtitle">Join life-changing gatherings across Rwanda</div>
+
         <div class="events-grid">
             <div class="event-card">
-                <div class="event-info">
-                    <h3>🎵 Kigali Gospel Concert</h3>
-                    <p><strong>May 30, 2026 • 5:00 PM</strong><br>BK Arena, Kigali</p>
-                    <p class="price">10,000 RWF</p>
-                    <button onclick="openUnifiedForm('ticket')" class="btn">🎟️ Buy Ticket</button>
-                </div>
+                <span class="vip-badge"><i class="fas fa-crown"></i> VIP Seating Available</span>
+                <h3>🎤 Kigali Gospel Explosion</h3>
+                <p><strong>May 30, 2026 | 5PM</strong><br>BK Arena, Kigali</p>
+                <div class="event-price">10,000 RWF</div>
+                <button onclick="openEventModal('Kigali Gospel Explosion', 10000, true)" class="btn btn-purple">🎟️ Buy Ticket (VIP/Regular)</button>
             </div>
-
             <div class="event-card">
-                <div class="event-info">
-                    <h3>🌊 Worship Night - Rwamagana</h3>
-                    <p><strong>June 15, 2026 • 6:00 PM</strong><br>Rwamagana  Stadium</p>
-                    <p class="free-entry">Free Entry</p>
-                    <button onclick="openUnifiedForm('register')" class="btn">📋 Register Now</button>
-                </div>
+                <span class="vip-badge"><i class="fas fa-hands-praying"></i> Free Worship Night</span>
+                <h3>🌊 Rwamagana Worship Night</h3>
+                <p><strong>June 15, 2026 | 6PM</strong><br>Rwamagana Stadium</p>
+                <p style="color:#2b6e3c; font-weight:bold;">FREE ENTRY | Register to attend</p>
+                <button onclick="openEventModal('Rwamagana Worship Night', 0, false)" class="btn btn-outline" style="background:#6b21a8; color:white; border:none;">📋 Register Now</button>
             </div>
-
             <div class="event-card">
-                <div class="event-info">
-                    <h3>⛰️ Ministry Conference - Gatsibo</h3>
-                    <p><strong>July 5, 2026 • 9:00 AM</strong><br>Gatsibo Community Centre</p>
-                    <button onclick="showLearnMore()" class="btn">📖 Learn More</button>
-                </div>
+                <span class="vip-badge"><i class="fas fa-church"></i> Conference</span>
+                <h3>⛰️ Gatsibo Ministry Conference</h3>
+                <p><strong>July 5, 2026 | 9AM</strong><br>Gatsibo Community Centre</p>
+                <button onclick="openLearnMoreModal()" class="btn btn-outline" style="border:2px solid #6b21a8; color:#6b21a8;">Learn More & Join Waitlist</button>
             </div>
         </div>
     </div>
 </section>
 
-<!-- ====================== UNIFIED MODAL ====================== -->
-<div id="unifiedModal" class="modal">
-    <div class="modal-content" id="unifiedModalContent">
-        <span class="close-btn" onclick="closeUnifiedModal()">×</span>
-        
-        
-        <h2 id="modalTitle">Join Event</h2>
-        
-        <form id="unifiedForm" onsubmit="handleUnifiedForm(event)">
-            <input type="text" id="fullName" placeholder="Full Name *" required>
-            <input type="email" id="email" placeholder="Email Address *" required>
-            <input type="tel" id="phone" placeholder="Phone Number *" required>
-            <select id="gender" required>
-                <option value="">Select Gender</option>
-                <option value="male">Male</option>
-                <option value="female">Female</option>
-            </select>
-
-            <div id="ticketOptions" style="display:none; margin:20px 0;">
-                <label>Number of Tickets</label>
-                <div class="quantity-wrapper">
-                    <button type="button" onclick="decreaseQty()" class="qty-btn">-</button>
-                    <input type="number" id="ticketQty" value="1" min="1" max="10" readonly>
-                    <button type="button" onclick="increaseQty()" class="qty-btn">+</button>
-                </div>
-                <p class="total-price">Total: <strong id="totalPrice">10,000 RWF</strong></p>
-            </div>
-
-            <button type="submit" id="submitBtn" class="btn">Submit</button>
-        </form>
-        <div id="unifiedSuccess" class="success-msg"></div>
-    </div>
-</div>
-
-<!-- Learn More Modal -->
-<div id="learnMoreModal" class="modal">
-    <div class="modal-content" id="learnModalContent">
-        <span class="close-btn" onclick="closeLearnMore()">×</span>
-        
-        
-        <h2>Ministry Conference - Gatsibo</h2>
-        <!-- Content y’Learn More -->
-        <p><strong>Date:</strong> July 5, 2026 | <strong>Time:</strong> 9AM - 5PM</p>
-        <p><strong>Venue:</strong> Gatsibo Community Centre</p>
-        <!-- ... other content ... -->
-        <button onclick="joinWaitingList()" class="btn" style="background:#3498db; width:100%; margin-top:15px;">Join Waiting List</button>
-    </div>
-</div>
-
-<script>
-    let currentAction = '';
-
-    // Scroll Inside Modal Only
-    function scrollModalUp(modalId) {
-        const modalContent = document.getElementById(modalId);
-        modalContent.scrollBy({ top: -300, behavior: 'smooth' });
-    }
-
-    function scrollModalDown(modalId) {
-        const modalContent = document.getElementById(modalId);
-        modalContent.scrollBy({ top: 300, behavior: 'smooth' });
-    }
-
-    function openUnifiedForm(action) {
-        currentAction = action;
-        const modal = document.getElementById('unifiedModal');
-        const title = document.getElementById('modalTitle');
-        const ticketOptions = document.getElementById('ticketOptions');
-        const submitBtn = document.getElementById('submitBtn');
-
-        if (action === 'ticket') {
-            title.textContent = "Buy Ticket - Kigali Gospel Concert";
-            ticketOptions.style.display = 'block';
-            submitBtn.textContent = "Pay Now";
-        } else {
-            title.textContent = "Register for Worship Night";
-            ticketOptions.style.display = 'none';
-            submitBtn.textContent = "Submit Registration";
-        }
-
-        modal.style.display = 'flex';
-        document.getElementById('unifiedSuccess').style.display = 'none';
-    }
-
-    function closeUnifiedModal() {
-        document.getElementById('unifiedModal').style.display = 'none';
-    }
-
-    function showLearnMore() {
-        document.getElementById('learnMoreModal').style.display = 'flex';
-    }
-
-    function closeLearnMore() {
-        document.getElementById('learnMoreModal').style.display = 'none';
-    }
-
-    function increaseQty() {
-        let qty = parseInt(document.getElementById('ticketQty').value);
-        if (qty < 10) document.getElementById('ticketQty').value = qty + 1;
-        updateTotalPrice();
-    }
-
-    function decreaseQty() {
-        let qty = parseInt(document.getElementById('ticketQty').value);
-        if (qty > 1) document.getElementById('ticketQty').value = qty - 1;
-        updateTotalPrice();
-    }
-
-    function updateTotalPrice() {
-        const qty = parseInt(document.getElementById('ticketQty').value) || 1;
-        document.getElementById('totalPrice').textContent = (qty * 10000).toLocaleString() + ' RWF';
-    }
-
-    function handleUnifiedForm(e) {
-        e.preventDefault();
-        const successDiv = document.getElementById('unifiedSuccess');
-        successDiv.style.display = 'block';
-        setTimeout(() => {
-            closeUnifiedModal();
-            e.target.reset();
-        }, 2800);
-    }
-
-    function joinWaitingList() {
-        alert("✅ Added to waiting list successfully!");
-        closeLearnMore();
-    }
-
-    window.onclick = function(event) {
-        if (event.target.classList.contains('modal')) {
-            event.target.style.display = 'none';
-        }
-    };
-</script>
-</body>
-</html>
-    <!-- MINISTRY VISION -->
-    <section id="ministry" class="ministry-section">
-        <div class="container">
-            <h2>🙌 My Ministry & Calling</h2>
-            <div style="max-width: 900px; margin: auto; text-align: center; font-size: 1.25rem;">
-                <p>Leading souls into divine presence through anointed worship and the uncompromised Gospel.</p>
-                <p style="margin-top: 20px;">Hearts healed, chains broken, and revival released across Rwanda & beyond.</p>
-            </div>
-        </div>
-    </section><!-- ========== TWO COLUMN FORM + TESTIMONIALS ========== -->
-<section id="contact-forms" class="split-form-section">
+<!-- Ministry Vision -->
+<section id="ministry" class="ministry-section">
     <div class="container">
-        <h2>✉️ Get in Touch with Shema Elisa Ministry</h2>
-        <p class="section-subtitle">Your feedback and messages are a great blessing to us.</p>
+        <div class="section-title" style="color: var(--gold);">🙌 My Ministry & Calling</div>
+        <div class="ministry-quote">
+            <p>"I am called to lead a generation into radical worship, healing and restoration. Through music and the Word, lives are transformed by His presence."</p>
+            <p style="margin-top: 25px; font-weight: 500;">— Shema Elisa, Gospel Minister</p>
+        </div>
+    </div>
+</section>
+
+<!-- Contact & Testimonials (Split forms + subscribe) -->
+<section id="contact">
+    <div class="container">
+        <div class="section-title">✉️ Stay Connected</div>
+        <div class="section-subtitle">Send feedback, prayer requests, or subscribe to ministry updates</div>
 
         <div class="forms-wrapper">
-
-            <!-- FEEDBACK FORM -->
+            <!-- Feedback Form -->
             <div class="form-card">
-                <h3>📝 Quick Feedback</h3>
-                <p>Share your testimony or rate our ministry</p>
-                
+                <h3>📝 Share Testimony</h3>
+                <p>Your story inspires many</p>
                 <form id="feedbackForm">
-                    <input type="text" id="fbName" class="split-input" placeholder="Your full name" required>
-                    
+                    <input type="text" id="fbName" class="split-input" placeholder="Your full name *" required>
                     <select id="fbRating" class="split-input" required>
-                        <option value="">⭐ Select your rating</option>
+                        <option value="">⭐ Rate Experience</option>
                         <option value="★★★★★">★★★★★ - Amazing</option>
-                        <option value="★★★★☆">★★★★☆ - Very Good</option>
+                        <option value="★★★★☆">★★★★☆ - Great</option>
                         <option value="★★★☆☆">★★★☆☆ - Good</option>
-                        <option value="★★☆☆☆">★★☆☆☆ - Fair</option>
                     </select>
-
-                    <textarea id="fbComment" rows="5" class="split-textarea" 
-                        placeholder="Write your feedback or testimony here..." required></textarea>
-
+                    <textarea id="fbComment" rows="4" class="split-textarea" placeholder="Write your testimony / feedback ..." required></textarea>
                     <div id="fbError" class="error-text"></div>
-                    <div id="fbSuccess" class="success-feedback">
-                        ✅ Thank you! Your feedback has been received and published.
-                    </div>
-
-                    <button type="submit" class="btn btn-block">📨 Submit Feedback</button>
+                    <div id="fbSuccess" class="success-msg">✅ Thank you! Your testimony is added.</div>
+                    <button type="submit" class="btn btn-purple" style="width:100%;">Submit Praise Report</button>
                 </form>
             </div>
 
-            <!-- MESSAGE FORM -->
+            <!-- Subscription & Message Form (Unified) -->
             <div class="form-card">
-                <h3>💬 Send a Message</h3>
-                <p>Booking, Prayer Request, Partnership or General Inquiry</p>
-                
-                <form id="messageForm">
-                    <input type="text" id="msgName" class="split-input" placeholder="Full name *" required>
-                    <input type="email" id="msgEmail" class="split-input" placeholder="Email address *" required>
-                    <input type="tel" id="msgPhone" class="split-input" placeholder="Phone number (optional)">
-                    <input type="text" id="msgSubject" class="split-input" placeholder="Subject *" required>
-                    
-                    <textarea id="msgContent" rows="5" class="split-textarea" 
-                        placeholder="Your message or prayer request..." required></textarea>
-
-                    <div id="msgError" class="error-text"></div>
-                    <div id="msgSuccess" class="success-message">
-                        📧 Message sent successfully! We will reply soon.
-                    </div>
-
-                    <button type="submit" class="btn btn-block">✉️ Send Message</button>
+                <h3>💌 Subscribe & Message</h3>
+                <p>Get event alerts + send inquiry</p>
+                <form id="unifiedContactForm">
+                    <input type="text" id="contactName" class="split-input" placeholder="Full name *" required>
+                    <input type="email" id="contactEmail" class="split-input" placeholder="Email address *" required>
+                    <input type="text" id="contactSubject" class="split-input" placeholder="Subject (Prayer/Booking/Message)">
+                    <textarea id="contactMsg" rows="4" class="split-textarea" placeholder="Your message or prayer request..."></textarea>
+                    <label style="display: flex; gap: 12px; align-items: center; margin-bottom: 20px;">
+                        <input type="checkbox" id="subscribeCheck" checked> <span>Subscribe to newsletter & event updates</span>
+                    </label>
+                    <div id="contactError" class="error-text"></div>
+                    <div id="contactSuccess" class="success-msg">📧 Message sent! You're now subscribed 🎉</div>
+                    <button type="submit" class="btn btn-primary" style="background:var(--gold); color:#1a0f2e;">Send & Subscribe</button>
                 </form>
             </div>
         </div>
 
-        <!-- Contact Info -->
-        <div class="contact-info-section">
-            <h3>📍 Contact Shema Elisa Ministry</h3>
-            <div class="contact-grid">
-                <div class="contact-item">
-                    <span class="icon">📞</span>
-                    <div><strong>Phone / WhatsApp</strong><br><a href="tel:+250788123456">+250 788 123 456</a></div>
-                </div>
-                <div class="contact-item">
-                    <span class="icon">✉️</span>
-                    <div><strong>Email</strong><br><a href="mailto:shemaelisa.ministry@gmail.com">shemaelisa.ministry@gmail.com</a></div>
-                </div>
-                <div class="contact-item">
-                    <span class="icon">📍</span>
-                    <div><strong>Location</strong><br>Kigali, Rwanda</div>
-                </div>
-                <div class="contact-item">
-                    <span class="icon">🌐</span>
-                    <div><strong>Follow Us</strong><br>Instagram | YouTube | Facebook</div>
-                </div>
+        <!-- Testimonials -->
+        <div style="margin-top: 30px;">
+            <h3 style="text-align:center; font-size: 1.8rem;">🌟 Listener Testimonies</h3>
+            <div id="testimonialGrid" class="testimonial-grid">
+                <div class="testimonial-card"><div class="stars">★★★★★</div><p>"I encountered God during the worship night. Her voice carries heaven's glory!"</p><strong>— Pastor John</strong></div>
+                <div class="testimonial-card"><div class="stars">★★★★★</div><p>"'Ni Yesu' changed my perspective. Deeply anointed."</p><strong>— Uwase Diane</strong></div>
+                <div class="testimonial-card"><div class="stars">★★★★☆</div><p>"Powerful presence, the concert in Kigali was unforgettable."</p><strong>— Elie M.</strong></div>
             </div>
         </div>
     </div>
 </section>
-
-<!-- ==================== TESTIMONIALS SECTION ==================== -->
-<section id="testimonials-section" class="testimonials-section">
-    <div class="container">
-        <h2>🌟 Listener Testimonies</h2>
-        <p class="section-subtitle">What people are saying about Shema Elisa’s ministry</p>
-        
-        <div id="testimonialGrid" class="testimonial-grid">
-            <!-- Initial Testimonials -->
-            <div class="testimonial-card">
-                <div class="stars">★★★★★</div>
-                <p class="quote">"Shema Elisa's worship concert changed my life. The Holy Spirit touched me deeply."</p>
-                <strong>— Pastor sebadende john</strong>
-            </div>
-            <div class="testimonial-card">
-                <div class="stars">★★★★★</div>
-                <p class="quote">"Her song 'Ni Yesu' became my daily anthem. God is using her mightily!"</p>
-                <strong>— Uwizeye sonia</strong>
-            </div>
-            <div class="testimonial-card">
-                <div class="stars">★★★★☆</div>
-                <p class="quote">"Powerful anointing! I felt God's presence during the worship night in Rwamagana."</p>
-                <strong>— Mutabazi emmanuel</strong>
-            </div>
-        </div>
-    </div>
-</section>
-
-<style>
-    .split-form-section {
-        padding: 80px 20px;
-        background: linear-gradient(135deg, #f8f9fa, #e9f5e9);
-    }
-    .testimonials-section {
-        padding: 80px 20px;
-        background: white;
-    }
-    .container { max-width: 1200px; margin: 0 auto; }
-    h2, h3 { text-align: center; color: #1e3a8a; }
-    .section-subtitle { text-align: center; margin-bottom: 40px; color: #555; font-size: 1.1rem; }
-
-    .forms-wrapper {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
-        gap: 30px;
-        margin-bottom: 60px;
-    }
-    .form-card {
-        background: white;
-        padding: 35px;
-        border-radius: 16px;
-        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-    }
-    .split-input, .split-textarea {
-        width: 100%;
-        padding: 14px 16px;
-        margin-bottom: 18px;
-        border: 1.5px solid #ddd;
-        border-radius: 8px;
-        font-size: 16px;
-    }
-    .split-textarea { resize: vertical; }
-
-    .btn {
-        background: #1e3a8a;
-        color: white;
-        padding: 15px;
-        border: none;
-        border-radius: 8px;
-        font-size: 17px;
-        cursor: pointer;
-        transition: all 0.3s ease;
-        font-weight: 600;
-    }
-    .btn:hover {
-        background: #2c5282;
-        transform: translateY(-3px);
-        box-shadow: 0 8px 20px rgba(30,58,138,0.3);
-    }
-
-    .error-text { color: #e74c3c; margin: 12px 0; font-size: 14px; display: none; }
-    .success-feedback, .success-message { 
-        color: #27ae60; 
-        margin: 15px 0; 
-        display: none; 
-        font-weight: 500;
-    }
-
-    /* Contact */
-    .contact-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-        gap: 25px;
-        margin-top: 25px;
-    }
-    .contact-item {
-        background: white;
-        padding: 20px;
-        border-radius: 12px;
-        box-shadow: 0 5px 15px rgba(0,0,0,0.06);
-        text-align: center;
-    }
-    .icon { font-size: 28px; margin-bottom: 12px; display: block; }
-
-    /* Testimonials */
-    .testimonial-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-        gap: 25px;
-    }
-    .testimonial-card {
-        background: #f8fafc;
-        padding: 25px;
-        border-radius: 16px;
-        box-shadow: 0 6px 20px rgba(0,0,0,0.07);
-        transition: all 0.4s ease;
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    .testimonial-card.show {
-        opacity: 1;
-        transform: translateY(0);
-    }
-    .stars { color: #f4b400; font-size: 1.4rem; margin-bottom: 12px; }
-    .quote { font-style: italic; line-height: 1.6; color: #333; margin-bottom: 15px; }
-</style>
-
-<script>
-// ==================== FEEDBACK FORM (with dynamic testimonial) ====================
-const feedbackForm = document.getElementById('feedbackForm');
-const fbError = document.getElementById('fbError');
-const fbSuccess = document.getElementById('fbSuccess');
-const testimonialGrid = document.getElementById('testimonialGrid');
-
-feedbackForm.addEventListener('submit', function(e) {
-    e.preventDefault();
-    fbError.style.display = 'none';
-    fbSuccess.style.display = 'none';
-
-    const name = document.getElementById('fbName').value.trim();
-    const rating = document.getElementById('fbRating').value;
-    const comment = document.getElementById('fbComment').value.trim();
-
-    if (!name || !rating || !comment) {
-        fbError.textContent = "Please fill all required fields.";
-        fbError.style.display = 'block';
-        return;
-    }
-
-    // Create new testimonial card
-    const newCard = document.createElement('div');
-    newCard.className = 'testimonial-card';
-    newCard.innerHTML = `
-        <div class="stars">${rating}</div>
-        <p class="quote">"${comment}"</p>
-        <strong>— ${name}</strong>
-    `;
-
-    // Add to grid
-    testimonialGrid.appendChild(newCard);
-
-    // Trigger animation
-    setTimeout(() => newCard.classList.add('show'), 50);
-
-    // Success message
-    fbSuccess.style.display = 'block';
-    feedbackForm.reset();
-
-    console.log("New Feedback Added:", { name, rating, comment });
-});
-
-// ==================== MESSAGE FORM ====================
-const messageForm = document.getElementById('messageForm');
-const msgError = document.getElementById('msgError');
-const msgSuccess = document.getElementById('msgSuccess');
-
-messageForm.addEventListener('submit', function(e) {
-    e.preventDefault();
-    msgError.style.display = 'none';
-    msgSuccess.style.display = 'none';
-
-    const name = document.getElementById('msgName').value.trim();
-    const email = document.getElementById('msgEmail').value.trim();
-    const subject = document.getElementById('msgSubject').value.trim();
-    const content = document.getElementById('msgContent').value.trim();
-
-    if (!name || !email || !subject || !content) {
-        msgError.textContent = "Please fill all required fields (*).";
-        msgError.style.display = 'block';
-        return;
-    }
-    if (!email.includes('@')) {
-        msgError.textContent = "Please enter a valid email address.";
-        msgError.style.display = 'block';
-        return;
-    }
-
-    setTimeout(() => {
-        msgSuccess.style.display = 'block';
-        messageForm.reset();
-        console.log("New Message:", { name, email, subject, content });
-    }, 800);
-});
-
-// Show initial testimonials with animation
-document.querySelectorAll('.testimonial-card').forEach((card, index) => {
-    setTimeout(() => card.classList.add('show'), 300 + index * 200);
-});
-</script>
-
-  
-
-<!-- FONT AWESOME -->
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
-
-<style>
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial, sans-serif;
-}
-
-
-
-/* FOOTER */
-.footer{
-    background:linear-gradient(to right,#4b0082,#6a0dad);
-    color:white;
-    padding:40px 8%;
-    margin-top:80px;
-}
-
-/* GRID */
-.footer-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:25px;
-}
-
-/* TITLES */
-.footer-col h2,
-.footer-col h3{
-    margin-bottom:12px;
-    font-size:20px;
-    color:#fff;
-}
-
-/* TEXT */
-.footer-col p,
-.footer-col a{
-    color:#ddd;
-    font-size:14px;
-    line-height:1.6;
-    text-decoration:none;
-}
-
-/* LINKS */
-.footer-col ul{
-    list-style:none;
-}
-
-.footer-col ul li{
-    margin-bottom:8px;
-}
-
-.footer-col ul li a:hover{
-    color:#fff;
-    padding-left:5px;
-    transition:0.3s;
-}
-
-/* ICONS */
-.footer-col i{
-    margin-right:8px;
-}
-
-/* SOCIAL LINKS */
-.social-links{
-    display:flex;
-    justify-content:center;
-    gap:12px;
-    margin-top:25px;
-}
-
-/* SOCIAL ICON */
-.social-icon{
-    width:42px;
-    height:42px;
-    border-radius:50%;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:white;
-    text-decoration:none;
-    font-size:18px;
-    transition:0.3s;
-}
-
-/* HOVER */
-.social-icon:hover{
-    transform:translateY(-5px);
-}
-
-/* COLORS */
-.instagram{
-    background:#e1306c;
-}
-
-.facebook{
-    background:#1877f2;
-}
-
-.twitter{
-    background:#1da1f2;
-}
-
-.whatsapp{
-    background:#25d366;
-}
-
-/* COPYRIGHT */
-.footer-bottom{
-    text-align:center;
-    margin-top:20px;
-    padding-top:15px;
-    border-top:1px solid rgba(255,255,255,0.2);
-}
-
-.footer-bottom p{
-    font-size:13px;
-    color:#ddd;
-}
-
-/* RESPONSIVE */
-@media(max-width:768px){
-
-    .footer{
-        padding:35px 5%;
-    }
-
-}
-
-</style>
-</head>
-
-<body>
 
 <!-- FOOTER -->
 <footer class="footer">
-
-    <div class="footer-grid">
-
-        <!-- ABOUT -->
-        <div class="footer-col">
-            <h2>SHEMA ELISA</h2>
-
-            <p>
-                Gospel minister spreading hope through worship music.
-            </p>
+    <div class="container">
+        <div class="footer-grid">
+            <div><h3 style="color:var(--gold);">SHEMA ELISA</h3><p>Leading worship across nations, bringing hope and revival.</p></div>
+            <div><h3>Quick Links</h3><p><a href="#music" style="color:#ccc;">Music</a><br><a href="#events" style="color:#ccc;">Events & Tour</a><br><a href="#ministry" style="color:#ccc;">Ministry</a></p></div>
+            <div><h3>Contact</h3><p><i class="fas fa-phone"></i> +250 788 123 456<br><i class="fas fa-envelope"></i> shemaelisa.ministry@gmail.com<br><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</p></div>
         </div>
-
-        <!-- LINKS -->
-        <div class="footer-col">
-            <h3>Quick Links</h3>
-
-            <ul>
-                <li><a href="#music">Music</a></li>
-                <li><a href="#events">Events</a></li>
-                <li><a href="#ministry">Ministry</a></li>
-            </ul>
+        <div class="social-links">
+            <a href="https://www.instagram.com/shemaelisaministry" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/c/ShemaElisaMinistry" class="social-icon"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.facebook.com/shemaelisaministry" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/250788123456" class="social-icon"><i class="fab fa-whatsapp"></i></a>
         </div>
-
-        <!-- CONTACT -->
-        <div class="footer-col">
-            <h3>Contact</h3>
-
-            <p><i class="fas fa-phone"></i> +250 788 123 456</p>
-            <p><i class="fas fa-envelope"></i> shemaelisa16@gmail.com</p>
-            <p><i class="fas fa-map-marker-alt"></i> Kigali, Rwanda</p>
-        </div>
-
+        <div style="text-align:center; border-top: 1px solid #2a253a; padding-top: 25px;">© 2026 Shema Elisa Ministry | All Glory to God</div>
     </div>
-
-    <!-- SOCIAL LINKS -->
-    <div class="social-links">
-
-        <a href="https://instagram.com" target="_blank" class="social-icon instagram">
-            <i class="fab fa-instagram"></i>
-        </a>
-
-        <a href="https://facebook.com" target="_blank" class="social-icon facebook">
-            <i class="fab fa-facebook-f"></i>
-        </a>
-
-        <a href="https://twitter.com" target="_blank" class="social-icon twitter">
-            <i class="fab fa-twitter"></i>
-        </a>
-
-        <a href="https://wa.me/250788123456" target="_blank" class="social-icon whatsapp">
-            <i class="fab fa-whatsapp"></i>
-        </a>
-
-    </div>
-
-    <!-- COPYRIGHT -->
-    <div class="footer-bottom">
-        <p>&copy; 2026 Shema Elisa | All Glory to God</p>
-    </div>
-
 </footer>
 
-<script>
-
-// SOCIAL HOVER EFFECT
-const icons = document.querySelectorAll(".social-icon");
-
-icons.forEach(icon => {
-
-    icon.addEventListener("mouseenter", () => {
-        icon.style.transform = "translateY(-5px)";
-    });
-
-    icon.addEventListener("mouseleave", () => {
-        icon.style.transform = "translateY(0)";
-    });
-
-});
-
-</script>
-
-
-    <!-- Ticket Modal -->
-    <div id="ticketModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); z-index:2000; align-items:center; justify-content:center;">
-        <div style="background:white; padding:35px; border-radius:28px; max-width:400px; text-align:center;">
-            <h2>🎟️ Kigali Concert</h2>
-            <p>May 30, 2026 • 5PM | 10,000 RWF</p>
-            <button onclick="confirmPurchase()" class="btn" style="margin:20px 0 10px;">Confirm Purchase</button>
-            <button onclick="closeModal()" style="background:#eee; border:none; padding:12px; width:100%; border-radius:50px;">Cancel</button>
+<!-- MODAL for Tickets (VIP + Regular) -->
+<div id="ticketModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeTicketModal()">&times;</span>
+        <h2 id="modalEventName">Event Name</h2>
+        <p id="modalEventPrice"></p>
+        <div id="vipOption" style="margin: 15px 0;">
+            <label><input type="radio" name="tier" value="regular" checked> Regular Ticket</label><br>
+            <label><input type="radio" name="tier" value="vip"> VIP Package (Front Row + Meet & Greet) <strong id="vipPrice"></strong></label>
         </div>
+        <label>Full Name:</label>
+        <input type="text" id="attendeeName" class="split-input" placeholder="Your name" required>
+        <label> Phone:</label>
+        <input type="text" id="attendeeContact" class="split-input" placeholder="Phone number">
+        <button onclick="processTicketBooking()" class="btn btn-primary" style="width:100%; margin-top:15px;">Confirm Booking</button>
     </div>
+</div>
 
-    <script>
-        // DYNAMIC MUSIC CARDS
-        const songs = [
-            {title: "Ni Yesu", link: "https://youtu.be/dQw4w9WgXcQ"},
-            {title: "Grace of God", link: "https://youtu.be/dQw4w9WgXcQ"},
-            {title: "Ntiwahora Urakaye", link: "https://youtu.be/dQw4w9WgXcQ"},
-            {title: "Hari Ibyiringiro", link: "https://youtu.be/dQw4w9WgXcQ"}
-        ];
-        function renderSongs() {
-            const container = document.getElementById('musicGrid');
-            if(container) {
-                container.innerHTML = songs.map(song => `
-                    <div class="song-card">
-                        <div style="padding:25px;">
-                            <h3>${song.title}</h3>
-                            <p style="color:#777;">Gospel Worship Single</p>
-                            <button onclick="window.open('${song.link}', '_blank')" class="btn" style="width:100%; margin-top:12px;">▶ Play on YouTube</button>
-                        </div>
+<!-- Learn More Modal (Conference) -->
+<div id="learnModal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal" onclick="closeLearnModal()">&times;</span>
+        <h2>⛰️ Gatsibo Ministry Conference</h2>
+        <p><strong>Date:</strong> July 5, 2026 | <strong>Time:</strong> 9AM - 5PM</p>
+        <p><strong>Speakers:</strong> Shema Elisa, Apostle Mugisha, Worship Intensive</p>
+        <p><strong>Sessions:</strong> Worship & warfare, prophetic declaration, ministry training.</p>
+        <button onclick="joinWaitlist()" class="btn btn-purple" style="width:100%; margin-top:20px;">Join Waiting List</button>
+    </div>
+</div>
+
+<script>
+    // Music data
+    const songs = [
+        { title: "Ni Yesu", img: "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=400&auto=format" },
+        { title: "Grace Abounds", img: "https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=400&auto=format" },
+        { title: "Ntiwahora Urakaye", img: "https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?w=400&auto=format" },
+        { title: "Hari Ibyiringiro", img: "https://images.unsplash.com/photo-1501612780327-45045538702b?w=400&auto=format" }
+    ];
+
+    function renderMusic() {
+        const container = document.getElementById('musicGrid');
+        if(container) {
+            container.innerHTML = songs.map(song => `
+                <div class="music-card">
+                    <img src="${song.img}" alt="${song.title}">
+                    <div class="music-info">
+                        <h3>${song.title}</h3>
+                        <p style="color:#6b21a8;">Worship Single</p>
+                        <button onclick="alert('🔊 Listen on Spotify, Apple Music coming soon')" class="btn btn-outline" style="border-color: #6b21a8; color:#6b21a8; width:100%;">Play Sample</button>
                     </div>
-                `).join('');
-            }
+                </div>
+            `).join('');
         }
-        
-        // ========== INDEPENDENT FORM HANDLERS ==========
-        // FEEDBACK FORM (left side) - sends only feedback data, shows success, resets, no conflict with right form
-        const feedbackForm = document.getElementById('feedbackForm');
-        const fbSuccessDiv = document.getElementById('fbSuccess');
-        const fbErrorDiv = document.getElementById('fbError');
-        
-        if(feedbackForm) {
-            feedbackForm.addEventListener('submit', function(e) {
-                e.preventDefault();
-                const name = document.getElementById('fbName').value.trim();
-                const rating = document.getElementById('fbRating').value;
-                const comment = document.getElementById('fbComment').value.trim();
-                
-                fbErrorDiv.style.display = 'none';
-                fbErrorDiv.innerText = '';
-                
-                if(!name || !rating || !comment) {
-                    fbErrorDiv.innerText = '❌ Please fill your name, rating and feedback.';
-                    fbErrorDiv.style.display = 'block';
-                    return;
-                }
-                if(comment.length < 4) {
-                    fbErrorDiv.innerText = '❌ Feedback comment must be at least 4 characters.';
-                    fbErrorDiv.style.display = 'block';
-                    return;
-                }
-                // simulate storing feedback / sending
-                fbSuccessDiv.style.display = 'block';
-                // reset feedback fields
-                document.getElementById('fbName').value = '';
-                document.getElementById('fbRating').value = '';
-                document.getElementById('fbComment').value = '';
-                setTimeout(() => {
-                    fbSuccessDiv.style.display = 'none';
-                }, 4500);
-                // optional console log: separate submission
-                console.log(`Feedback submitted: ${name}, ${rating}, comment: ${comment}`);
-            });
+    }
+    renderMusic();
+
+    // Ticket modal logic with VIP
+    let currentEvent = { name: '', price: 0, hasVip: false };
+    function openEventModal(eventName, basePrice, hasVip) {
+        currentEvent = { name: eventName, price: basePrice, hasVip };
+        document.getElementById('modalEventName').innerText = eventName;
+        const vipDiv = document.getElementById('vipOption');
+        if(hasVip) {
+            vipDiv.style.display = 'block';
+            document.getElementById('vipPrice').innerHTML = `+5,000 RWF (VIP Total: ${basePrice + 5000} RWF)`;
+            document.getElementById('modalEventPrice').innerHTML = `Regular: ${basePrice.toLocaleString()} RWF | VIP: ${basePrice+5000} RWF`;
+        } else {
+            vipDiv.style.display = 'none';
+            document.getElementById('modalEventPrice').innerHTML = `Price: ${basePrice === 0 ? 'FREE' : basePrice.toLocaleString() + ' RWF'}`;
         }
-        
-        // MESSAGE FORM (right side) - email, subject, message
-        const messageForm = document.getElementById('messageForm');
-        const msgSuccessDiv = document.getElementById('msgSuccess');
-        const msgErrorDiv = document.getElementById('msgError');
-        
-        if(messageForm) {
-            messageForm.addEventListener('submit', function(e) {
-                e.preventDefault();
-                const msgName = document.getElementById('msgName').value.trim();
-                const msgEmail = document.getElementById('msgEmail').value.trim();
-                const msgSubject = document.getElementById('msgSubject').value.trim();
-                const msgContent = document.getElementById('msgContent').value.trim();
-                
-                msgErrorDiv.style.display = 'none';
-                msgErrorDiv.innerText = '';
-                
-                if(!msgName || !msgEmail || !msgSubject || !msgContent) {
-                    msgErrorDiv.innerText = '⚠️ All fields are required for message.';
-                    msgErrorDiv.style.display = 'block';
-                    return;
-                }
-                const emailPattern = /^[^\s@]+@([^\s@]+\.)+[^\s@]+$/;
-                if(!emailPattern.test(msgEmail)) {
-                    msgErrorDiv.innerText = '📧 Please enter a valid email address.';
-                    msgErrorDiv.style.display = 'block';
-                    return;
-                }
-                if(msgContent.length < 5) {
-                    msgErrorDiv.innerText = 'Message must be longer than 5 characters.';
-                    msgErrorDiv.style.display = 'block';
-                    return;
-                }
-                // show success, reset message form only
-                msgSuccessDiv.style.display = 'block';
-                document.getElementById('msgName').value = '';
-                document.getElementById('msgEmail').value = '';
-                document.getElementById('msgSubject').value = '';
-                document.getElementById('msgContent').value = '';
-                setTimeout(() => {
-                    msgSuccessDiv.style.display = 'none';
-                }, 5000);
-                console.log(`Message from ${msgName} (${msgEmail}): ${msgSubject} - ${msgContent}`);
-                // here you could add actual fetch to backend
-            });
+        document.getElementById('ticketModal').style.display = 'flex';
+    }
+
+    function closeTicketModal() { document.getElementById('ticketModal').style.display = 'none'; }
+    function closeLearnModal() { document.getElementById('learnModal').style.display = 'none'; }
+
+    function processTicketBooking() {
+        const name = document.getElementById('attendeeName').value.trim();
+        const contact = document.getElementById('attendeeContact').value.trim();
+        if (!name || !contact) { alert("Please provide name and contact info."); return; }
+        let tier = "Regular";
+        let total = currentEvent.price;
+        if (currentEvent.hasVip) {
+            const selected = document.querySelector('input[name="tier"]:checked').value;
+            if (selected === 'vip') { tier = "VIP"; total = currentEvent.price + 5000; }
         }
-        
-        // Ticket modal functions
-        function buyTicket() {
-            document.getElementById('ticketModal').style.display = 'flex';
+        alert(`✅ ${tier} ticket booked for ${currentEvent.name}!\nName: ${name}\nTotal: ${total === 0 ? 'FREE' : total.toLocaleString() + ' RWF'}\nWe'll send details to ${contact}`);
+        closeTicketModal();
+        document.getElementById('attendeeName').value = '';
+        document.getElementById('attendeeContact').value = '';
+    }
+
+    function openLearnMoreModal() {
+        document.getElementById('learnModal').style.display = 'flex';
+    }
+    function joinWaitlist() {
+        alert("🙏 You've joined the waiting list! We'll contact you with conference details.");
+        closeLearnModal();
+    }
+
+    // FEEDBACK + testimonial update
+    const feedbackForm = document.getElementById('feedbackForm');
+    const testimonialGrid = document.getElementById('testimonialGrid');
+    feedbackForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('fbName').value.trim();
+        const rating = document.getElementById('fbRating').value;
+        const comment = document.getElementById('fbComment').value.trim();
+        if(!name || !rating || !comment) {
+            document.getElementById('fbError').innerText = "All fields required.";
+            document.getElementById('fbError').style.display = 'block';
+            return;
         }
-        function closeModal() {
-            document.getElementById('ticketModal').style.display = 'none';
+        const newCard = document.createElement('div');
+        newCard.className = 'testimonial-card';
+        newCard.innerHTML = `<div class="stars">${rating}</div><p>"${comment.substring(0,150)}"</p><strong>— ${name}</strong>`;
+        testimonialGrid.prepend(newCard);
+        document.getElementById('fbSuccess').style.display = 'block';
+        feedbackForm.reset();
+        setTimeout(() => { document.getElementById('fbSuccess').style.display = 'none'; }, 3000);
+        document.getElementById('fbError').style.display = 'none';
+    });
+
+    // SUBSCRIBE + message handler
+    const contactForm = document.getElementById('unifiedContactForm');
+    contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const name = document.getElementById('contactName').value.trim();
+        const email = document.getElementById('contactEmail').value.trim();
+        const subject = document.getElementById('contactSubject').value;
+        const msg = document.getElementById('contactMsg').value.trim();
+        const subscribe = document.getElementById('subscribeCheck').checked;
+        if(!name || !email) {
+            document.getElementById('contactError').innerText = "Name and email required";
+            document.getElementById('contactError').style.display = 'block';
+            return;
         }
-        function confirmPurchase() {
-            alert("🎉 Ticket reserved! We'll contact you via SMS/Email. Thank you for supporting Gospel ministry.");
-            closeModal();
+        if(!email.includes('@')) {
+            document.getElementById('contactError').innerText = "Valid email required";
+            document.getElementById('contactError').style.display = 'block';
+            return;
         }
-        
-        // active nav highlight on scroll (simple)
-        window.addEventListener('scroll', () => {
-            const sections = document.querySelectorAll('section[id]');
-            let current = '';
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop - 150;
-                if(pageYOffset >= sectionTop) {
-                    current = section.getAttribute('id');
-                }
-            });
-            document.querySelectorAll('.nav-links a').forEach(a => {
-                a.classList.remove('active');
-                if(a.getAttribute('href') === `#${current}`) {
-                    a.classList.add('active');
-                }
-                if(current === 'contact-forms' && a.getAttribute('href') === '#contact-forms') a.classList.add('active');
-                if(!current && a.getAttribute('href') === '#home') a.classList.add('active');
-            });
+        if(subscribe) { localStorage.setItem('subscribedEmail', email); }
+        document.getElementById('contactSuccess').style.display = 'block';
+        contactForm.reset();
+        document.getElementById('subscribeCheck').checked = true;
+        setTimeout(() => { document.getElementById('contactSuccess').style.display = 'none'; }, 3500);
+        document.getElementById('contactError').style.display = 'none';
+        console.log(`Message from ${name} (${email}) | Subscribe:${subscribe}`);
+    });
+
+    // Close modals on outside click
+    window.onclick = function(e) {
+        if(e.target.classList.contains('modal')) e.target.style.display = 'none';
+    };
+    // Active nav highlight
+    window.addEventListener('scroll', () => {
+        const sections = document.querySelectorAll('section[id]');
+        let current = '';
+        sections.forEach(section => {
+            const top = section.offsetTop - 120;
+            if(pageYOffset >= top) current = section.getAttribute('id');
         });
-        
-        renderSongs();
-        
-        // Ensure both forms are isolated (already separate by id)
-        // extra style to hide default success messages on load
-        window.onload = function() {
-            if(fbSuccessDiv) fbSuccessDiv.style.display = 'none';
-            if(msgSuccessDiv) msgSuccessDiv.style.display = 'none';
-            if(fbErrorDiv) fbErrorDiv.style.display = 'none';
-            if(msgErrorDiv) msgErrorDiv.style.display = 'none';
-            // initial active home link
-            document.querySelector('.nav-links a[href="#home"]')?.classList.add('active');
-        };
-    </script>
-    
+        document.querySelectorAll('.nav-links a').forEach(a => {
+            a.classList.remove('active');
+            if(a.getAttribute('href') === `#${current}`) a.classList.add('active');
+        });
+    });
+</script>
 </body>
 </html>
